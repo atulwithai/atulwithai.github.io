@@ -1,371 +1,237 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>AVDreamworks — Creative Digital & AI Studio</title>
-
-    <meta name="description"
-        content="AVDreamworks is an independent digital studio specializing in creative UI engineering, AI agent workflows, and modern web systems.">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Atul Kumar (@atulwithai) — AI Automation &amp; Agentic Workflows</title>
+  <meta name="description" content="Building practical AI automation tools and agentic workflows with Python. Async-first.">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="#" class="logo">AVDREAMWORKS</a>
-
-        <nav>
-            <a href="#work">Work</a>
-            <a href="#capabilities">Capabilities</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-
-    <main>
-
-        <!-- Hero -->
-        <section class="hero">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">INDEPENDENT DIGITAL & AI STUDIO</p>
-
-                <h1>
-                    Engineering digital experiences
-                    <span>with code & AI.</span>
-                </h1>
-
-                <p class="hero-description">
-                    AVDreamworks is an independent creative studio crafting minimalist web interfaces,
-                    defensive test harnesses, and automated agent workflows.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#work" class="button button-primary">
-                        Explore Studio Work
-                    </a>
-
-                    <a href="#contact" class="button button-secondary">
-                        Studio Inquiries
-                    </a>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Work -->
-        <section class="section" id="work">
-
-            <div class="section-heading">
-                <p class="eyebrow">SELECTED STUDIO PROJECTS</p>
-
-                <h2>
-                    A selection of our
-                    <span>studio work & experiments.</span>
-                </h2>
-            </div>
-
-
-            <div class="projects">
-
-                <!-- Project 01 -->
-                <article class="project">
-
-                    <div class="project-image project-image-1">
-                        <span>01</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div>
-                            <p class="project-number">01</p>
-
-                            <h3>Solana Test Suite</h3>
-
-                            <p>
-                                Defensive unit test harness and serialization invariant
-                                verifier for Solana SPL Token instruction payloads.
-                                Official upstream contributor to solana-py.
-                            </p>
-                        </div>
-
-                        <div class="tags">
-                            <span>Solana</span>
-                            <span>Python</span>
-                            <span>Unit Testing</span>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Project 02 -->
-                <article class="project">
-
-                    <div class="project-image project-image-2">
-                        <span>02</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div>
-                            <p class="project-number">02</p>
-
-                            <h3>Autonomous Swarm Engine</h3>
-
-                            <p>
-                                Decentralized multi-agent workflow architecture orchestrating
-                                task discovery, isolated sandboxed test runners, and HTTP 402 micro-payment endpoints.
-                            </p>
-                        </div>
-
-                        <div class="tags">
-                            <span>Agent Swarms</span>
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Project 03 -->
-                <article class="project">
-
-                    <div class="project-image project-image-3">
-                        <span>03</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div>
-                            <p class="project-number">03</p>
-
-                            <h3>Nova Studio Interface</h3>
-
-                            <p>
-                                Minimalist dashboard architecture exploring dense telemetry,
-                                human-in-the-loop review gates, and high typographic contrast.
-                            </p>
-                        </div>
-
-                        <div class="tags">
-                            <span>UI Engineering</span>
-                            <span>Design Systems</span>
-                        </div>
-
-                    </div>
-
-                </article>
-
-
-                <!-- Project 04 -->
-                <article class="project">
-
-                    <div class="project-image project-image-4">
-                        <span>04</span>
-                    </div>
-
-                    <div class="project-info">
-
-                        <div>
-                            <p class="project-number">04</p>
-
-                            <h3>AI Visual & Prompt Lab</h3>
-
-                            <p>
-                                Systematic research exploring multimodal generative media,
-                                prompt architecture, and rapid prototyping workflows.
-                            </p>
-                        </div>
-
-                        <div class="tags">
-                            <span>Generative AI</span>
-                            <span>Creative Tech</span>
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Capabilities -->
-        <section class="section skills-section" id="capabilities">
-
-            <div class="section-heading">
-                <p class="eyebrow">STUDIO CAPABILITIES</p>
-
-                <h2>
-                    Disciplines & <span>technical stack.</span>
-                </h2>
-            </div>
-
-
-            <div class="skills">
-
-                <div class="skill-group">
-
-                    <h3>Systems & Code</h3>
-
-                    <div class="skill-list">
-                        <span>Python</span>
-                        <span>JavaScript</span>
-                        <span>HTML5 / CSS3</span>
-                        <span>Git Workflows</span>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-group">
-
-                    <h3>AI & Automation</h3>
-
-                    <div class="skill-list">
-                        <span>Agent Swarms</span>
-                        <span>Prompt Architecture</span>
-                        <span>Evaluation Frameworks</span>
-                        <span>Workflow Automation</span>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-group">
-
-                    <h3>Interface & Craft</h3>
-
-                    <div class="skill-list">
-                        <span>UI Engineering</span>
-                        <span>Design Systems</span>
-                        <span>Typography</span>
-                        <span>Responsive Layouts</span>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-group">
-
-                    <h3>Web3 & Verification</h3>
-
-                    <div class="skill-list">
-                        <span>Solana / SPL</span>
-                        <span>Unit Test Suites</span>
-                        <span>Invariant Testing</span>
-                        <span>Open Source PRs</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- About -->
-        <section class="section about-section" id="about">
-
-            <div class="section-heading">
-                <p class="eyebrow">ABOUT AVDREAMWORKS</p>
-
-                <h2>
-                    Technology, design
-                    <span>& autonomous systems.</span>
-                </h2>
-            </div>
-
-
-            <div class="about-content">
-
-                <p class="about-large">
-                    AVDreamworks is an independent digital studio operating at the intersection
-                    of minimalist design, Python systems, and AI automation.
-                </p>
-
-                <div class="about-text">
-
-                    <p>
-                        We build robust software assets, from defensive unit testing
-                        frameworks and Web3 tools to clean, high-finish web interfaces.
-                        We prioritize clarity, test-driven validation, and resilient architecture.
-                    </p>
-
-                    <p>
-                        Every project follows a subtractive engineering standard: zero unnecessary noise,
-                        deterministic logic, and production-grade craftsmanship.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Contact -->
-        <section class="contact-section" id="contact">
-
-            <p class="eyebrow">COLLABORATION</p>
-
-            <h2>
-                Have a project or bounty?
-                <span>Let's build together.</span>
-            </h2>
-
-            <a
-                href="https://github.com/atulwithai"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-email"
-            >
-                github.com/atulwithai ↗
-            </a>
-
-            <div class="social-links">
-
-                <a href="https://github.com/atulwithai" target="_blank" rel="noopener noreferrer">
-                    GitHub Profile ↗
-                </a>
-
-                <a href="https://github.com/atulwithai?tab=repositories" target="_blank" rel="noopener noreferrer">
-                    Repositories ↗
-                </a>
-
-                <a href="https://github.com/atulwithai/solana-test-suite" target="_blank" rel="noopener noreferrer">
-                    Solana Test Suite ↗
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <p>© 2026 AVDreamworks Studio</p>
-
-        <p>Independent Digital & AI Studio</p>
-
-    </footer>
-
-
+  <div class="dot-backdrop" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <span class="mono-meta">@atulwithai</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#focus">Focus</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="https://github.com/atulwithai" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color scheme">
+          <span class="icon-sun" aria-hidden="true">Light</span>
+          <span class="icon-moon" aria-hidden="true">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Atul Kumar · Python &amp; AI Systems</p>
+        <h1 id="hero-title" class="hero-title">AI Automation &amp; Agentic Workflows</h1>
+        <p class="lead">
+          Building lean, reproducible Python automation tools and multi-step agent pipelines.
+          Async-first collaboration via written specs, clean code, and verifiable demos.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/atulwithai" target="_blank" rel="noopener noreferrer">
+            View GitHub <span class="link-arrow" aria-hidden="true">-&gt;</span>
+          </a>
+          <a class="btn btn-secondary" href="#work">Work &amp; History</a>
+        </div>
+      </div>
+
+      <div class="hero-diagram bento-card" aria-label="Agentic workflow pipeline diagram">
+        <div class="diagram-header">
+          <span class="mono-meta">WORKFLOW ARCHITECTURE</span>
+          <span class="mono-meta">4 STAGES</span>
+        </div>
+        <svg class="pipeline-svg" viewBox="0 0 420 260" role="img" aria-label="Four-stage pipeline: Spec, Orchestrate, Verify, Deliver">
+          <!-- Connectors -->
+          <path class="pipeline-connector" d="M 195 54 H 225" />
+          <path class="pipeline-connector" d="M 315 86 V 114 H 105 V 142" />
+          <path class="pipeline-connector" d="M 195 174 H 225" />
+
+          <!-- Node 01: Spec -->
+          <rect class="pipeline-node" x="15" y="22" width="180" height="64" rx="8" />
+          <text class="svg-step" x="29" y="42">01 · SPEC</text>
+          <text class="svg-title" x="29" y="60">Input &amp; Constraints</text>
+          <text class="svg-sub" x="29" y="75">Schema + target state</text>
+
+          <!-- Node 02: Orchestrate -->
+          <rect class="pipeline-node" x="225" y="22" width="180" height="64" rx="8" />
+          <text class="svg-step" x="239" y="42">02 · ORCHESTRATE</text>
+          <text class="svg-title" x="239" y="60">Agent Routing</text>
+          <text class="svg-sub" x="239" y="75">Tool calls + state</text>
+
+          <!-- Node 03: Verify -->
+          <rect class="pipeline-node" x="15" y="142" width="180" height="64" rx="8" />
+          <text class="svg-step" x="29" y="162">03 · VERIFY</text>
+          <text class="svg-title" x="29" y="180">Deterministic Tests</text>
+          <text class="svg-sub" x="29" y="195">pytest + assertions</text>
+
+          <!-- Node 04: Deliver -->
+          <rect class="pipeline-node pipeline-node-accent" x="225" y="142" width="180" height="64" rx="8" />
+          <text class="svg-step svg-step-accent" x="239" y="162">04 · DELIVER</text>
+          <text class="svg-title" x="239" y="180">Clean Output</text>
+          <text class="svg-sub" x="239" y="195">CLI / PR / JSON artifact</text>
+
+          <!-- Bottom caption -->
+          <text class="svg-caption" x="15" y="238">ASYNC PIPELINE · REPRODUCIBLE BY DEFAULT</text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="focus" class="section" aria-labelledby="focus-heading">
+      <div class="section-head">
+        <p class="eyebrow">Capabilities</p>
+        <h2 id="focus-heading">Technical Focus</h2>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card">
+          <span class="mono-meta">01 · AUTOMATION</span>
+          <h3>Agentic Workflows</h3>
+          <p>Multi-step AI pipelines designed to turn unstructured inputs into structured, verifiable outputs.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Tool Calling</span>
+            <span class="tag">CLI Tools</span>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <span class="mono-meta">02 · VERIFICATION</span>
+          <h3>Test &amp; Quality Harnesses</h3>
+          <p>Deterministic test suites and clean Git workflows so automated code is easy to inspect and trust.</p>
+          <div class="tag-row">
+            <span class="tag">pytest</span>
+            <span class="tag">GitHub CLI</span>
+            <span class="tag">HTML / CSS / JS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="section-head">
+        <p class="eyebrow">Verified Record</p>
+        <h2 id="work-heading">Work &amp; Open-Source History</h2>
+      </div>
+      <div class="bento-grid bento-grid-work">
+        <a class="bento-card bento-card-wide card-link" href="https://github.com/atulwithai/logrca" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="mono-meta">PYTHON CLI · OPEN SOURCE</span>
+            <span class="status-pill status-done">Shipped</span>
+          </div>
+          <h3>logrca — Log Root-Cause Analyzer</h3>
+          <p>Zero-dependency Python CLI that extracts structured JSON/Markdown root-cause reports from error logs and stack traces, with offline heuristic parsing and optional Gemini API support.</p>
+        </a>
+
+        <a class="bento-card card-link" href="https://github.com/michaelhly/solana-py/pull/735" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="mono-meta">PR #735</span>
+            <span class="status-pill status-done">Merged</span>
+          </div>
+          <h3>michaelhly/solana-py</h3>
+          <p>Added unit tests for <code>create_associated_token_account</code>.</p>
+        </a>
+
+        <a class="bento-card card-link" href="https://github.com/michaelhly/solana-py/pull/732" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="mono-meta">PR #732</span>
+            <span class="status-pill status-done">Merged</span>
+          </div>
+          <h3>michaelhly/solana-py</h3>
+          <p>Added unit tests for the SPL-Token <code>transfer</code> instruction parser.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="process" class="section" aria-labelledby="process-heading">
+      <div class="section-head">
+        <p class="eyebrow">Collaboration Model</p>
+        <h2 id="process-heading">Async-First Delivery</h2>
+      </div>
+      <ol class="rail-grid">
+        <li class="rail-step">
+          <span class="mono-meta">01</span>
+          <h3>Written Spec</h3>
+          <p>Clear scope, inputs, and expected output format agreed upfront in text.</p>
+        </li>
+        <li class="rail-step">
+          <span class="mono-meta">02</span>
+          <h3>Code + Tests</h3>
+          <p>Focused implementation with reproducible CLI commands and test results.</p>
+        </li>
+        <li class="rail-step">
+          <span class="mono-meta">03</span>
+          <h3>Async Delivery</h3>
+          <p>Clean GitHub repository or pull request ready to run and verify.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono-meta">Atul Kumar · @atulwithai</span>
+      <a class="mono-meta" href="https://github.com/atulwithai/atulwithai.github.io" target="_blank" rel="noopener noreferrer">
+        Source on GitHub <span class="link-arrow" aria-hidden="true">-&gt;</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      const btn = document.getElementById("theme-toggle");
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function getCurrentTheme() {
+        const stored = (() => {
+          try { return localStorage.getItem("color-scheme"); } catch { return null; }
+        })();
+        if (stored === "light" || stored === "dark") return stored;
+        return mq.matches ? "dark" : "light";
+      }
+
+      btn.addEventListener("click", () => {
+        const current = getCurrentTheme();
+        const target = current === "dark" ? "light" : "dark";
+        const systemTheme = mq.matches ? "dark" : "light";
+
+        try {
+          if (target === systemTheme) {
+            localStorage.removeItem("color-scheme");
+            meta.content = "light dark";
+          } else {
+            localStorage.setItem("color-scheme", target);
+            meta.content = target;
+          }
+        } catch {
+          meta.content = target;
+        }
+      });
+
+      window.addEventListener("storage", (e) => {
+        if (e.key === "color-scheme") {
+          meta.content = (e.newValue === "light" || e.newValue === "dark") ? e.newValue : "light dark";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
